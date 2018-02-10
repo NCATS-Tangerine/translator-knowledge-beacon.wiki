@@ -1,10 +1,10 @@
 [Back to Home](https://github.com/NCATS-Tangerine/translator-knowledge-beacon/wiki)
 
-#Overview
+# Overview
 
 The Knowledge Beacon Application Programming Interface is a Representational State Transfer (REST) web service interface specified using the Swagger 2.0 documentation protocol. The Swagger protocol has some standard tools that can generate a foundation of stub code for implementing a wrapper using the API. We provide some details about this here.
 
-##Spring Boot Server
+## Spring Boot Server
 
 The [swagger-codegen](https://github.com/swagger-api/swagger-codegen) project can be used to generate client and server libraries/applications to use the API. 
 
