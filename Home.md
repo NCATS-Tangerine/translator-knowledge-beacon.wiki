@@ -6,4 +6,6 @@ Heh Knowledge Beacon Fans! We'd like to start leveraging this site to:
 
 2. Create a "cookbook" for beacon wrapping and for using the beacon ecosystem (e.g. more details on "how to go about things" including beacon validation, etc.)
 
+[Directly using the Knowledge Beacon API](https://github.com/NCATS-Tangerine/translator-knowledge-beacon/wiki/Using-the-Knowledge-Beacon-API)
+
 
